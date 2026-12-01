@@ -34,7 +34,7 @@ direction: ltr
 	</a>
 </div>
 
-当前稳定版本为 [3.0.0](https://make.wordpress.org/cli/2026/12/01/wp-cli-v3-0-0-release-notes/)。获取公告可关注 [Twitter 上的 @wpcli](https://twitter.com/wpcli) 或 [订阅邮件更新](https://make.wordpress.org/cli/subscribe/)。前往[路线图](https://make.wordpress.org/cli/handbook/roadmap/)查看未来版本的规划概览。
+当前稳定版本为 [3.0.1](https://make.wordpress.org/cli/2026/12/01/wp-cli-v3-0-1-release-notes/)。获取公告可关注 [Twitter 上的 @wpcli](https://twitter.com/wpcli) 或 [订阅邮件更新](https://make.wordpress.org/cli/subscribe/)。前往[路线图](https://make.wordpress.org/cli/handbook/roadmap/)查看未来版本的规划概览。
 
 [![Testing](https://github.com/wp-cli/automated-tests/actions/workflows/testing.yml/badge.svg)](https://github.com/wp-cli/automated-tests/actions/workflows/testing.yml) [![Average time to resolve an issue](https://isitmaintained.com/badge/resolution/wp-cli/wp-cli.svg)](https://isitmaintained.com/project/wp-cli/wp-cli "Average time to resolve an issue") [![Percentage of issues still open](https://isitmaintained.com/badge/open/wp-cli/wp-cli.svg)](https://isitmaintained.com/project/wp-cli/wp-cli "Percentage of issues still open")
 
@@ -114,7 +114,7 @@ WP_CLI phar path:
 WP-CLI packages dir:    /home/wp-cli/.wp-cli/packages/
 WP-CLI global config:
 WP-CLI project config:  /home/wp-cli/wp-cli.yml
-WP-CLI version: 3.0.0
+WP-CLI version: 3.0.1
 ```
 
 ### 更新
@@ -127,7 +127,7 @@ WP-CLI version: 3.0.0
 
 ### Tab 自动补全
 
-WP-CLI 还提供适用于 Bash 与 ZSH 的 Tab 补全脚本。只需下载 [wp-completion.bash](https://raw.githubusercontent.com/wp-cli/wp-cli/v3.0.0/utils/wp-completion.bash) 并在 `~/.bash_profile` 中进行 source：
+WP-CLI 还提供适用于 Bash 与 ZSH 的 Tab 补全脚本。只需下载 [wp-completion.bash](https://raw.githubusercontent.com/wp-cli/wp-cli/v3.0.1/utils/wp-completion.bash) 并在 `~/.bash_profile` 中进行 source：
 
 ```bash
 source /FULL/PATH/TO/wp-completion.bash
