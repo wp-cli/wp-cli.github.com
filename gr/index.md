@@ -45,8 +45,8 @@ Success: 34 transients deleted from the database.
 Πριν την εγκατάσταση του WP-CLI, παρακαλούμε βεβαιωθείτε ότι το περιβάλλον σας ανταποκρίνεται στις ελάχιστες απαιτήσεις:
 
 - Περιβάλλον UNIX-like (OS X, Linux, FreeBSD, Cygwin), περιορισμένη υποστήριξη σε περιβάλλον Windows
-- PHP 5.3.29 ή νεότερη
-- WordPress 3.7 ή νεότερο
+- PHP 7.2.24 ή νεότερη
+- WordPress 4.9 ή νεότερο
 
 Μόλις επιβεβαιώσετε τις απαιτήσεις, μεταφορτώστε το αρχείο [wp-cli.phar](https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar) χρησιμοποιώντας την εντολή `wget` ή `curl`:
 

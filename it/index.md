@@ -45,8 +45,8 @@ Come metodo di installazione, raccomandiamo di scaricare il Phar. Se vi occorre,
 Prima di procedere con l'installazione di WP-CLI, vi preghiamo di assicurarvi che il vostro ambiente soddisfi i minimi requisiti richiesti:
 
 - Ambiente UNIX-like (OS X, Linux, FreeBSD, Cygwin); in ambienti Windows il supporto è limitato
-- PHP 5.3.29 o successivo
-- WordPress 3.7 o successivo
+- PHP 7.2.24 o successivo
+- WordPress 4.9 o successivo
 
 Una volta che avrete verificato i requisiti, scaricate il file [wp-cli.phar](https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar) mediante `wget` o `curl`:
 

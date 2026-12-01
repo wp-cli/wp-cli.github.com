@@ -45,7 +45,7 @@ Phar फाइल डाउनलोड गरेर स्थापना ग�
 स्थापना गर्नु अघि कृपया न्यूनतम आवश्यकताहरू पूरा भएको निश्चित गर्नुहोस्:
 
 - UNIX जस्तै वातावरण (OS X, Linux, FreeBSD, Cygwin); Windows वातावरणमा सीमित समर्थन
-- PHP 5.3.29 वा पछि
+- PHP 7.2.24 वा पछि
 - वर्डप्रेस 3.7 वा पछि
 
 आवश्यकताहरु प्रमाणित गरिसकेपछि `wget` वा `curl` प्रयोग गरि [wp-cli.phar](https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar) फाइल डाउनलोड गर्नुहोस्:

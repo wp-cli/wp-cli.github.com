@@ -34,7 +34,7 @@ direction: ltr
 	</a>
 </div>
 
-当前稳定版本为 [2.12.0](https://make.wordpress.org/cli/2025/05/07/wp-cli-v2-12-0-release-notes/)。获取公告可关注 [Twitter 上的 @wpcli](https://twitter.com/wpcli) 或 [订阅邮件更新](https://make.wordpress.org/cli/subscribe/)。前往[路线图](https://make.wordpress.org/cli/handbook/roadmap/)查看未来版本的规划概览。
+当前稳定版本为 [3.0.0](https://make.wordpress.org/cli/2026/12/01/wp-cli-v3-0-0-release-notes/)。获取公告可关注 [Twitter 上的 @wpcli](https://twitter.com/wpcli) 或 [订阅邮件更新](https://make.wordpress.org/cli/subscribe/)。前往[路线图](https://make.wordpress.org/cli/handbook/roadmap/)查看未来版本的规划概览。
 
 [![Testing](https://github.com/wp-cli/automated-tests/actions/workflows/testing.yml/badge.svg)](https://github.com/wp-cli/automated-tests/actions/workflows/testing.yml) [![Average time to resolve an issue](https://isitmaintained.com/badge/resolution/wp-cli/wp-cli.svg)](https://isitmaintained.com/project/wp-cli/wp-cli "Average time to resolve an issue") [![Percentage of issues still open](https://isitmaintained.com/badge/open/wp-cli/wp-cli.svg)](https://isitmaintained.com/project/wp-cli/wp-cli "Percentage of issues still open")
 
@@ -74,8 +74,8 @@ Success: 34 transients deleted from the database.
 在安装 WP-CLI 之前，请确保你的环境满足以下最低要求：
 
 - 类 UNIX 环境（OS X、Linux、FreeBSD、Cygwin）；Windows 环境支持有限
-- PHP 5.6 或更高版本
-- WordPress 3.7 或更高版本。低于最新版的 WordPress 可能会有功能退化
+- PHP 7.2.24 或更高版本
+- WordPress 4.9 或更高版本。低于最新版的 WordPress 可能会有功能退化
 
 确认满足要求后，使用 `wget` 或 `curl` 下载 [wp-cli.phar](https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar) 文件：
 
@@ -114,7 +114,7 @@ WP_CLI phar path:
 WP-CLI packages dir:    /home/wp-cli/.wp-cli/packages/
 WP-CLI global config:
 WP-CLI project config:  /home/wp-cli/wp-cli.yml
-WP-CLI version: 2.12.0
+WP-CLI version: 3.0.0
 ```
 
 ### 更新
@@ -127,7 +127,7 @@ WP-CLI version: 2.12.0
 
 ### Tab 自动补全
 
-WP-CLI 还提供适用于 Bash 与 ZSH 的 Tab 补全脚本。只需下载 [wp-completion.bash](https://raw.githubusercontent.com/wp-cli/wp-cli/v2.12.0/utils/wp-completion.bash) 并在 `~/.bash_profile` 中进行 source：
+WP-CLI 还提供适用于 Bash 与 ZSH 的 Tab 补全脚本。只需下载 [wp-completion.bash](https://raw.githubusercontent.com/wp-cli/wp-cli/v3.0.0/utils/wp-completion.bash) 并在 `~/.bash_profile` 中进行 source：
 
 ```bash
 source /FULL/PATH/TO/wp-completion.bash
